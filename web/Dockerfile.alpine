@@ -1,0 +1,7 @@
+# V2: single-stage, root, tetapi base image alpine (hanya untuk pengukuran perbandingan)
+FROM node:22.12.0-alpine3.21
+WORKDIR /app
+COPY . .
+RUN npm install
+EXPOSE 3000
+CMD ["node", "src/server.js"]
